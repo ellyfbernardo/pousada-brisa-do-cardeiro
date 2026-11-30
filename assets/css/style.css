@@ -1029,6 +1029,9 @@ svg use { pointer-events: none; }
   background: var(--line-light);
 }
 .footer-bottom p { margin: 0; }
+.credit { opacity: .6; font-size: .75rem; }
+.credit a { text-decoration: none; transition: color .3s; }
+.credit a:hover { color: var(--cream); }
 .to-top { text-decoration: none; letter-spacing: .08em; }
 .to-top:hover { color: var(--cream); }
 
