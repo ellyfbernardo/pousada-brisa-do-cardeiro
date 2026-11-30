@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pousadabrisadocardeiro.com.br/sitemap.xml
+Sitemap: https://www.pousadabrisadocardeiro.com.br/sitemap.xml
