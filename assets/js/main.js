@@ -364,7 +364,7 @@
 
   function lbRender() {
     var img = lbItems[lbIndex];
-    lbImg.src = img.currentSrc || img.src;
+    lbImg.src = img.src; // src é sempre a maior versão da foto
     lbImg.alt = img.alt;
     lbCap.textContent = img.alt;
     lbCount.textContent = (lbIndex + 1) + ' / ' + lbItems.length;

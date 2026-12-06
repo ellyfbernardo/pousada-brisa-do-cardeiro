@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title data-i18n="meta.title">Pousada Brisa do Cardeiro | A menos de 200 m da praia em São Miguel do Gostoso – RN</title>
-  <meta name="description" data-i18n-attr="content:meta.description" content="Pousada boutique a menos de 200 metros da Praia do Cardeiro, em São Miguel do Gostoso (RN). Suítes com ar-condicionado e varanda, rooftop com vista e café da manhã. Reserve pelo WhatsApp.">
+  <title data-i18n="meta.title">Pousada na Praia do Cardeiro em São Miguel do Gostoso | Brisa do Cardeiro</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Pousada boutique a 200 m da Praia do Cardeiro, no centro de São Miguel do Gostoso (RN). Suítes com ar e varanda, rooftop e café da manhã. Reserve pelo WhatsApp.">
   <link rel="canonical" href="https://www.pousadabrisadocardeiro.com.br/">
   <link rel="alternate" hreflang="pt-BR" href="https://www.pousadabrisadocardeiro.com.br/">
   <link rel="alternate" hreflang="en" href="https://www.pousadabrisadocardeiro.com.br/?lang=en">
@@ -30,10 +30,9 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Monsieur+La+Doulaise&display=swap">
-  <link rel="preload" as="image" href="assets/img/rooftop-pergolado.jpg" fetchpriority="high">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/jost.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/rooftop-pergolado-1280.webp" imagesrcset="assets/img/rooftop-pergolado-480.webp 480w, assets/img/rooftop-pergolado-800.webp 800w, assets/img/rooftop-pergolado-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
 
@@ -41,6 +40,7 @@
   {
     "@context": "https://schema.org",
     "@type": "LodgingBusiness",
+    "@id": "https://www.pousadabrisadocardeiro.com.br/#pousada",
     "name": "Pousada Brisa do Cardeiro",
     "description": "Pousada boutique a menos de 200 metros da Praia do Cardeiro, em São Miguel do Gostoso (RN), com suítes com ar-condicionado e varanda, rooftop com vista e café da manhã.",
     "url": "https://www.pousadabrisadocardeiro.com.br/",
@@ -52,6 +52,8 @@
       "https://www.pousadabrisadocardeiro.com.br/assets/img/suite-familia.jpg"
     ],
     "telephone": "+55 84 99440-1796",
+    "currenciesAccepted": "BRL",
+    "availableLanguage": ["pt-BR", "en", "es"],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Rua Praia do Cardeiro, 38 – Centro",
@@ -72,7 +74,26 @@
       { "@type": "LocationFeatureSpecification", "name": "Ar-condicionado", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Café da manhã", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Estacionamento privativo gratuito", "value": true },
-      { "@type": "LocationFeatureSpecification", "name": "Rooftop / terraço", "value": true }
+      { "@type": "LocationFeatureSpecification", "name": "Rooftop / terraço", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Frigobar", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Varanda", "value": true }
+    ],
+    "containsPlace": [
+      {
+        "@type": "HotelRoom",
+        "name": "Suíte Casal",
+        "occupancy": { "@type": "QuantitativeValue", "maxValue": 2 },
+        "bed": { "@type": "BedDetails", "typeOfBed": "Cama de casal", "numberOfBeds": 1 }
+      },
+      {
+        "@type": "HotelRoom",
+        "name": "Suíte Família",
+        "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 },
+        "bed": [
+          { "@type": "BedDetails", "typeOfBed": "Cama de casal", "numberOfBeds": 1 },
+          { "@type": "BedDetails", "typeOfBed": "Cama de solteiro", "numberOfBeds": 1 }
+        ]
+      }
     ],
     "sameAs": ["https://www.instagram.com/pousadabrisadocardeiro/"]
   }
@@ -157,11 +178,11 @@
     <section class="hero" id="inicio">
       <div class="hero-stage">
         <div class="hero-media">
-          <img src="assets/img/rooftop-pergolado.jpg" width="1280" height="853" fetchpriority="high" data-i18n-attr="alt:hero.alt" alt="Rooftop da pousada com pergolado de madeira, mesas e vista para os coqueirais sob o céu azul">
+          <img src="assets/img/rooftop-pergolado-1280.webp" srcset="assets/img/rooftop-pergolado-480.webp 480w, assets/img/rooftop-pergolado-800.webp 800w, assets/img/rooftop-pergolado-1280.webp 1280w" sizes="100vw" width="1280" height="853" fetchpriority="high" data-i18n-attr="alt:hero.alt" alt="Rooftop da pousada com pergolado de madeira, mesas e vista para os coqueirais sob o céu azul">
         </div>
         <div class="container hero-content">
-          <p class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">São Miguel do Gostoso · Rio Grande do Norte</p>
-          <h1 class="hero-title" data-i18n-html="hero.title">Onde a brisa do mar<br><em>encontra o descanso</em></h1>
+          <h1 class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">Pousada na Praia do Cardeiro · São Miguel do Gostoso – RN</h1>
+          <p class="hero-title" data-i18n-html="hero.title">Onde a brisa do mar<br><em>encontra o descanso</em></p>
           <p class="hero-lead" data-i18n="hero.lead">Pousada boutique a menos de 200 metros da Praia do Cardeiro, com suítes aconchegantes, rooftop com vista para os coqueirais e o charme rústico da madeira.</p>
           <div class="hero-ctas">
             <a class="btn btn--primary" href="https://wa.me/5584994401796" data-wa="greeting" target="_blank" rel="noopener">
@@ -240,10 +261,10 @@
         </div>
         <div class="about-media" data-reveal>
           <figure class="about-photo about-photo--main">
-            <img src="assets/img/fachada-aerea.jpg" width="1280" height="1127" loading="lazy" data-i18n-attr="alt:about.img1" alt="Vista aérea da pousada: rooftop com pergolado, varandas com móveis de madeira e fachada com cobogós">
+            <img src="assets/img/fachada-aerea-1280.webp" srcset="assets/img/fachada-aerea-480.webp 480w, assets/img/fachada-aerea-800.webp 800w, assets/img/fachada-aerea-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="1127" loading="lazy" data-i18n-attr="alt:about.img1" alt="Vista aérea da pousada: rooftop com pergolado, varandas com móveis de madeira e fachada com cobogós">
           </figure>
           <figure class="about-photo about-photo--detail">
-            <img src="assets/img/varanda-noite.jpg" width="1280" height="720" loading="lazy" data-i18n-attr="alt:about.img2" alt="Varanda iluminada à noite, com cadeiras rústicas de madeira em frente à suíte">
+            <img src="assets/img/varanda-noite-1280.webp" srcset="assets/img/varanda-noite-480.webp 480w, assets/img/varanda-noite-800.webp 800w, assets/img/varanda-noite-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="720" loading="lazy" data-i18n-attr="alt:about.img2" alt="Varanda iluminada à noite, com cadeiras rústicas de madeira em frente à suíte">
           </figure>
           <svg class="about-ornament" aria-hidden="true"><use href="#i-cobogo"/></svg>
         </div>
@@ -263,10 +284,10 @@
           <article class="room-card" data-reveal>
             <div class="carousel" data-carousel aria-roledescription="carrossel" data-i18n-attr="aria-label:rooms.casal.gallery" aria-label="Fotos da Suíte Casal">
               <div class="carousel-track" tabindex="0">
-                <figure class="carousel-slide"><img src="assets/img/suite-casal.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.casal1" alt="Suíte Casal com cama de casal, cabeceira de rodelas de madeira, prateleiras e frigobar"></figure>
-                <figure class="carousel-slide"><img src="assets/img/suite-casal-cabeceira.jpg" width="853" height="1280" loading="lazy" data-i18n-attr="alt:img.casal2" alt="Cabeceira artesanal e luminária pendente de fibra natural"></figure>
-                <figure class="carousel-slide"><img src="assets/img/suite-casal-detalhe.jpg" width="720" height="1280" loading="lazy" data-i18n-attr="alt:img.casal3" alt="Cama arrumada com roupa de cama branca e ar-condicionado"></figure>
-                <figure class="carousel-slide"><img src="assets/img/banheiro.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.bath" alt="Banheiro com bancada marmorizada, espelho com moldura de madeira e box de vidro"></figure>
+                <figure class="carousel-slide"><img src="assets/img/suite-casal-1280.webp" srcset="assets/img/suite-casal-480.webp 480w, assets/img/suite-casal-800.webp 800w, assets/img/suite-casal-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.casal1" alt="Suíte Casal com cama de casal, cabeceira de rodelas de madeira, prateleiras e frigobar"></figure>
+                <figure class="carousel-slide"><img src="assets/img/suite-casal-cabeceira-853.webp" srcset="assets/img/suite-casal-cabeceira-480.webp 480w, assets/img/suite-casal-cabeceira-800.webp 800w, assets/img/suite-casal-cabeceira-853.webp 853w" sizes="(min-width: 900px) 50vw, 100vw" width="853" height="1280" loading="lazy" data-i18n-attr="alt:img.casal2" alt="Cabeceira artesanal e luminária pendente de fibra natural"></figure>
+                <figure class="carousel-slide"><img src="assets/img/suite-casal-detalhe-720.webp" srcset="assets/img/suite-casal-detalhe-480.webp 480w, assets/img/suite-casal-detalhe-720.webp 720w" sizes="(min-width: 900px) 50vw, 100vw" width="720" height="1280" loading="lazy" data-i18n-attr="alt:img.casal3" alt="Cama arrumada com roupa de cama branca e ar-condicionado"></figure>
+                <figure class="carousel-slide"><img src="assets/img/banheiro-1280.webp" srcset="assets/img/banheiro-480.webp 480w, assets/img/banheiro-800.webp 800w, assets/img/banheiro-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.bath" alt="Banheiro com bancada marmorizada, espelho com moldura de madeira e box de vidro"></figure>
               </div>
               <button class="carousel-btn carousel-btn--prev" type="button" data-i18n-attr="aria-label:carousel.prev" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
               <button class="carousel-btn carousel-btn--next" type="button" data-i18n-attr="aria-label:carousel.next" aria-label="Próxima foto"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
@@ -293,10 +314,10 @@
           <article class="room-card" data-reveal>
             <div class="carousel" data-carousel aria-roledescription="carrossel" data-i18n-attr="aria-label:rooms.familia.gallery" aria-label="Fotos da Suíte Família">
               <div class="carousel-track" tabindex="0">
-                <figure class="carousel-slide"><img src="assets/img/suite-familia.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.fam1" alt="Suíte Família com cama de casal, cama de solteiro e luminárias pendentes"></figure>
-                <figure class="carousel-slide"><img src="assets/img/suite-familia-varanda.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.fam2" alt="Suíte Família com portas venezianas abertas para a varanda"></figure>
-                <figure class="carousel-slide"><img src="assets/img/suite-familia-detalhe.jpg" width="853" height="1280" loading="lazy" data-i18n-attr="alt:img.fam3" alt="Toalhas dobradas sobre a cama e luminárias de fibra natural acesas"></figure>
-                <figure class="carousel-slide"><img src="assets/img/banheiro.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.bath" alt="Banheiro com bancada marmorizada, espelho com moldura de madeira e box de vidro"></figure>
+                <figure class="carousel-slide"><img src="assets/img/suite-familia-1280.webp" srcset="assets/img/suite-familia-480.webp 480w, assets/img/suite-familia-800.webp 800w, assets/img/suite-familia-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.fam1" alt="Suíte Família com cama de casal, cama de solteiro e luminárias pendentes"></figure>
+                <figure class="carousel-slide"><img src="assets/img/suite-familia-varanda-1280.webp" srcset="assets/img/suite-familia-varanda-480.webp 480w, assets/img/suite-familia-varanda-800.webp 800w, assets/img/suite-familia-varanda-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.fam2" alt="Suíte Família com portas venezianas abertas para a varanda"></figure>
+                <figure class="carousel-slide"><img src="assets/img/suite-familia-detalhe-853.webp" srcset="assets/img/suite-familia-detalhe-480.webp 480w, assets/img/suite-familia-detalhe-800.webp 800w, assets/img/suite-familia-detalhe-853.webp 853w" sizes="(min-width: 900px) 50vw, 100vw" width="853" height="1280" loading="lazy" data-i18n-attr="alt:img.fam3" alt="Toalhas dobradas sobre a cama e luminárias de fibra natural acesas"></figure>
+                <figure class="carousel-slide"><img src="assets/img/banheiro-1280.webp" srcset="assets/img/banheiro-480.webp 480w, assets/img/banheiro-800.webp 800w, assets/img/banheiro-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.bath" alt="Banheiro com bancada marmorizada, espelho com moldura de madeira e box de vidro"></figure>
               </div>
               <button class="carousel-btn carousel-btn--prev" type="button" data-i18n-attr="aria-label:carousel.prev" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
               <button class="carousel-btn carousel-btn--next" type="button" data-i18n-attr="aria-label:carousel.next" aria-label="Próxima foto"><svg aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
@@ -353,9 +374,9 @@
           </div>
         </div>
         <div class="rooftop-media" data-reveal>
-          <figure class="rt rt--a"><img src="assets/img/rooftop-vista.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img1" alt="Rooftop com mesas de madeira sob o pergolado e vista para coqueiros, aerogeradores e céu azul"></figure>
-          <figure class="rt rt--b"><img src="assets/img/rooftop-mesas.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img2" alt="Mesas e cadeiras de madeira no rooftop, com buganvílias em primeiro plano"></figure>
-          <figure class="rt rt--c"><img src="assets/img/recanto.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img3" alt="Recanto com banco de madeira, almofadas e mesa de centro"></figure>
+          <figure class="rt rt--a"><img src="assets/img/rooftop-vista-1280.webp" srcset="assets/img/rooftop-vista-480.webp 480w, assets/img/rooftop-vista-800.webp 800w, assets/img/rooftop-vista-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img1" alt="Rooftop com mesas de madeira sob o pergolado e vista para coqueiros, aerogeradores e céu azul"></figure>
+          <figure class="rt rt--b"><img src="assets/img/rooftop-mesas-1280.webp" srcset="assets/img/rooftop-mesas-480.webp 480w, assets/img/rooftop-mesas-800.webp 800w, assets/img/rooftop-mesas-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img2" alt="Mesas e cadeiras de madeira no rooftop, com buganvílias em primeiro plano"></figure>
+          <figure class="rt rt--c"><img src="assets/img/recanto-1280.webp" srcset="assets/img/recanto-480.webp 480w, assets/img/recanto-800.webp 800w, assets/img/recanto-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 100vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img3" alt="Recanto com banco de madeira, almofadas e mesa de centro"></figure>
         </div>
       </div>
     </section>
@@ -368,15 +389,15 @@
           <h2 class="section-title" data-i18n-html="gal.title">Cada detalhe, <em>um convite</em></h2>
         </header>
         <div class="gallery-grid" data-reveal>
-          <button type="button" class="g-item g-big"><img src="assets/img/rooftop-pergolado.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:hero.alt" alt="Rooftop da pousada com pergolado de madeira, mesas e vista para os coqueirais sob o céu azul"></button>
-          <button type="button" class="g-item g-tall"><img src="assets/img/suite-familia-detalhe.jpg" width="853" height="1280" loading="lazy" data-i18n-attr="alt:img.fam3" alt="Toalhas dobradas sobre a cama e luminárias de fibra natural acesas"></button>
-          <button type="button" class="g-item"><img src="assets/img/banheiro.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.bath" alt="Banheiro com bancada marmorizada, espelho com moldura de madeira e box de vidro"></button>
-          <button type="button" class="g-item"><img src="assets/img/recanto.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img3" alt="Recanto com banco de madeira, almofadas e mesa de centro"></button>
-          <button type="button" class="g-item g-wide"><img src="assets/img/varanda-noite.jpg" width="1280" height="720" loading="lazy" data-i18n-attr="alt:about.img2" alt="Varanda iluminada à noite, com cadeiras rústicas de madeira em frente à suíte"></button>
-          <button type="button" class="g-item g-tall"><img src="assets/img/suite-casal-cabeceira.jpg" width="853" height="1280" loading="lazy" data-i18n-attr="alt:img.casal2" alt="Cabeceira artesanal e luminária pendente de fibra natural"></button>
-          <button type="button" class="g-item"><img src="assets/img/rooftop-mesas.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img2" alt="Mesas e cadeiras de madeira no rooftop, com buganvílias em primeiro plano"></button>
-          <button type="button" class="g-item g-wide"><img src="assets/img/suite-familia-varanda.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.fam2" alt="Suíte Família com portas venezianas abertas para a varanda"></button>
-          <button type="button" class="g-item"><img src="assets/img/suite-casal.jpg" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.casal1" alt="Suíte Casal com cama de casal, cabeceira de rodelas de madeira, prateleiras e frigobar"></button>
+          <button type="button" class="g-item g-big"><img src="assets/img/rooftop-pergolado-1280.webp" srcset="assets/img/rooftop-pergolado-480.webp 480w, assets/img/rooftop-pergolado-800.webp 800w, assets/img/rooftop-pergolado-1280.webp 1280w" sizes="(min-width: 900px) 33vw, 50vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:hero.alt" alt="Rooftop da pousada com pergolado de madeira, mesas e vista para os coqueirais sob o céu azul"></button>
+          <button type="button" class="g-item g-tall"><img src="assets/img/suite-familia-detalhe-853.webp" srcset="assets/img/suite-familia-detalhe-480.webp 480w, assets/img/suite-familia-detalhe-800.webp 800w, assets/img/suite-familia-detalhe-853.webp 853w" sizes="(min-width: 900px) 33vw, 50vw" width="853" height="1280" loading="lazy" data-i18n-attr="alt:img.fam3" alt="Toalhas dobradas sobre a cama e luminárias de fibra natural acesas"></button>
+          <button type="button" class="g-item"><img src="assets/img/banheiro-1280.webp" srcset="assets/img/banheiro-480.webp 480w, assets/img/banheiro-800.webp 800w, assets/img/banheiro-1280.webp 1280w" sizes="(min-width: 900px) 33vw, 50vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.bath" alt="Banheiro com bancada marmorizada, espelho com moldura de madeira e box de vidro"></button>
+          <button type="button" class="g-item"><img src="assets/img/recanto-1280.webp" srcset="assets/img/recanto-480.webp 480w, assets/img/recanto-800.webp 800w, assets/img/recanto-1280.webp 1280w" sizes="(min-width: 900px) 33vw, 50vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img3" alt="Recanto com banco de madeira, almofadas e mesa de centro"></button>
+          <button type="button" class="g-item g-wide"><img src="assets/img/varanda-noite-1280.webp" srcset="assets/img/varanda-noite-480.webp 480w, assets/img/varanda-noite-800.webp 800w, assets/img/varanda-noite-1280.webp 1280w" sizes="(min-width: 900px) 33vw, 50vw" width="1280" height="720" loading="lazy" data-i18n-attr="alt:about.img2" alt="Varanda iluminada à noite, com cadeiras rústicas de madeira em frente à suíte"></button>
+          <button type="button" class="g-item g-tall"><img src="assets/img/suite-casal-cabeceira-853.webp" srcset="assets/img/suite-casal-cabeceira-480.webp 480w, assets/img/suite-casal-cabeceira-800.webp 800w, assets/img/suite-casal-cabeceira-853.webp 853w" sizes="(min-width: 900px) 33vw, 50vw" width="853" height="1280" loading="lazy" data-i18n-attr="alt:img.casal2" alt="Cabeceira artesanal e luminária pendente de fibra natural"></button>
+          <button type="button" class="g-item"><img src="assets/img/rooftop-mesas-1280.webp" srcset="assets/img/rooftop-mesas-480.webp 480w, assets/img/rooftop-mesas-800.webp 800w, assets/img/rooftop-mesas-1280.webp 1280w" sizes="(min-width: 900px) 33vw, 50vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:roof.img2" alt="Mesas e cadeiras de madeira no rooftop, com buganvílias em primeiro plano"></button>
+          <button type="button" class="g-item g-wide"><img src="assets/img/suite-familia-varanda-1280.webp" srcset="assets/img/suite-familia-varanda-480.webp 480w, assets/img/suite-familia-varanda-800.webp 800w, assets/img/suite-familia-varanda-1280.webp 1280w" sizes="(min-width: 900px) 33vw, 50vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.fam2" alt="Suíte Família com portas venezianas abertas para a varanda"></button>
+          <button type="button" class="g-item"><img src="assets/img/suite-casal-1280.webp" srcset="assets/img/suite-casal-480.webp 480w, assets/img/suite-casal-800.webp 800w, assets/img/suite-casal-1280.webp 1280w" sizes="(min-width: 900px) 33vw, 50vw" width="1280" height="853" loading="lazy" data-i18n-attr="alt:img.casal1" alt="Suíte Casal com cama de casal, cabeceira de rodelas de madeira, prateleiras e frigobar"></button>
         </div>
       </div>
     </section>
@@ -439,7 +460,7 @@
       <div class="container location-grid">
         <div class="location-info" data-reveal>
           <p class="eyebrow" data-i18n="loc.eyebrow">Localização</p>
-          <h2 class="section-title" data-i18n-html="loc.title">A poucos passos <em>do mar</em></h2>
+          <h2 class="section-title" data-i18n-html="loc.title">A menos de 200 m da <em>Praia do Cardeiro</em></h2>
           <p data-i18n="loc.lead">Na Rua Praia do Cardeiro, no centro de Gostoso: a praia fica a menos de 200 metros, e restaurantes, bares e lojas estão a uma curta caminhada.</p>
           <address class="address">
             <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
@@ -466,7 +487,7 @@
 
     <!-- RESERVAS -->
     <section class="section booking" id="reservas">
-      <div class="booking-bg" aria-hidden="true"><img src="assets/img/rooftop-mesas.jpg" width="1280" height="853" loading="lazy" alt=""></div>
+      <div class="booking-bg" aria-hidden="true"><img src="assets/img/rooftop-mesas-1280.webp" srcset="assets/img/rooftop-mesas-480.webp 480w, assets/img/rooftop-mesas-800.webp 800w, assets/img/rooftop-mesas-1280.webp 1280w" sizes="100vw" width="1280" height="853" loading="lazy" alt=""></div>
       <div class="container booking-grid">
         <div class="booking-intro" data-reveal>
           <p class="script script--light" data-i18n="book.kicker">Reserve</p>

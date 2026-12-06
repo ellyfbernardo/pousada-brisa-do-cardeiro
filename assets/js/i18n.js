@@ -29,8 +29,8 @@ window.I18N = {
   },
 
   en: {
-    'meta.title': 'Pousada Brisa do Cardeiro | Boutique guesthouse less than 200 m from the beach in São Miguel do Gostoso, Brazil',
-    'meta.description': 'Boutique guesthouse less than 200 metres from Cardeiro Beach in São Miguel do Gostoso, Rio Grande do Norte, Brazil. Air-conditioned suites with balconies, rooftop terrace and breakfast. Book via WhatsApp.',
+    'meta.title': 'Guesthouse near Cardeiro Beach, São Miguel do Gostoso | Brisa do Cardeiro',
+    'meta.description': 'Boutique pousada 200 m from Cardeiro Beach in São Miguel do Gostoso, Brazil: air-conditioned suites with balconies, rooftop and breakfast, close to the kitesurf spots.',
     'a11y.skip': 'Skip to content',
     'brand.home': 'Pousada Brisa do Cardeiro — back to top',
     'nav.label': 'Main navigation',
@@ -46,7 +46,7 @@ window.I18N = {
     'nav.close': 'Close menu',
 
     'hero.alt': 'The pousada’s rooftop with a wooden pergola, tables and views over the palm groves under a blue sky',
-    'hero.eyebrow': 'São Miguel do Gostoso · Rio Grande do Norte · Brazil',
+    'hero.eyebrow': 'Guesthouse near Cardeiro Beach · São Miguel do Gostoso, Brazil',
     'hero.title': 'Where the sea breeze<br><em>meets pure rest</em>',
     'hero.lead': 'A boutique guesthouse less than 200 metres from Cardeiro Beach, with cosy suites, a rooftop overlooking the palm groves and the rustic charm of natural wood.',
     'hero.scroll': 'Scroll down',
@@ -143,7 +143,7 @@ window.I18N = {
     'exp.note.cta': 'Ask for tips on WhatsApp',
 
     'loc.eyebrow': 'Location',
-    'loc.title': 'Just steps <em>from the sea</em>',
+    'loc.title': 'Less than 200 m from <em>Cardeiro Beach</em>',
     'loc.lead': 'On Rua Praia do Cardeiro, in central Gostoso: the beach is less than 200 metres away, and restaurants, bars and shops are a short walk away.',
     'loc.d1': 'Cardeiro Beach',
     'loc.d2': 'Tourinhos Beach',
@@ -205,8 +205,8 @@ window.I18N = {
   },
 
   es: {
-    'meta.title': 'Pousada Brisa do Cardeiro | Posada a menos de 200 m de la playa en São Miguel do Gostoso, Brasil',
-    'meta.description': 'Posada boutique a menos de 200 metros de la Playa do Cardeiro, en São Miguel do Gostoso (RN), Brasil. Suites con aire acondicionado y balcón, rooftop con vista y desayuno. Reserve por WhatsApp.',
+    'meta.title': 'Posada en la Playa do Cardeiro, São Miguel do Gostoso | Brisa do Cardeiro',
+    'meta.description': 'Posada boutique a 200 m de la Playa do Cardeiro, en el centro de São Miguel do Gostoso, Brasil. Suites con aire y balcón, rooftop y desayuno. Reserve por WhatsApp.',
     'a11y.skip': 'Saltar al contenido',
     'brand.home': 'Pousada Brisa do Cardeiro — volver al inicio',
     'nav.label': 'Navegación principal',
@@ -222,7 +222,7 @@ window.I18N = {
     'nav.close': 'Cerrar menú',
 
     'hero.alt': 'Rooftop de la posada con pérgola de madera, mesas y vista a los cocoteros bajo el cielo azul',
-    'hero.eyebrow': 'São Miguel do Gostoso · Rio Grande do Norte · Brasil',
+    'hero.eyebrow': 'Posada en la Playa do Cardeiro · São Miguel do Gostoso, Brasil',
     'hero.title': 'Donde la brisa del mar<br><em>se encuentra con el descanso</em>',
     'hero.lead': 'Posada boutique a menos de 200 metros de la Playa do Cardeiro, con suites acogedoras, un rooftop con vista a los cocoteros y el encanto rústico de la madera.',
     'hero.scroll': 'Desplazarse hacia abajo',
@@ -319,7 +319,7 @@ window.I18N = {
     'exp.note.cta': 'Pedir consejos por WhatsApp',
 
     'loc.eyebrow': 'Ubicación',
-    'loc.title': 'A pocos pasos <em>del mar</em>',
+    'loc.title': 'A menos de 200 m de la <em>Playa do Cardeiro</em>',
     'loc.lead': 'En la Rua Praia do Cardeiro, en el centro de Gostoso: la playa está a menos de 200 metros, y restaurantes, bares y tiendas, a una corta caminata.',
     'loc.d1': 'Playa do Cardeiro',
     'loc.d2': 'Playa de Tourinhos',
