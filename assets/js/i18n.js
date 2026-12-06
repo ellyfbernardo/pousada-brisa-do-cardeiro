@@ -151,6 +151,7 @@ window.I18N = {
     'loc.d4': 'Natal International Airport',
     'loc.route': 'Get directions',
     'loc.waze': 'Open in Waze',
+    'loc.gmaps': 'Google reviews',
     'loc.map': 'Map showing the location of Pousada Brisa do Cardeiro',
 
     'book.kicker': 'Book',
@@ -327,6 +328,7 @@ window.I18N = {
     'loc.d4': 'Aeropuerto Internacional de Natal',
     'loc.route': 'Cómo llegar',
     'loc.waze': 'Abrir en Waze',
+    'loc.gmaps': 'Reseñas en Google',
     'loc.map': 'Mapa con la ubicación de la Pousada Brisa do Cardeiro',
 
     'book.kicker': 'Reserve',
