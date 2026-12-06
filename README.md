@@ -7,6 +7,9 @@ Idiomas: português, inglês e espanhol. Reservas pelo WhatsApp **+55 (84) 99440
 
 ```
 index.html              página principal (todo o texto em português fica aqui)
+en/, es/                páginas em inglês e espanhol (geradas, ver abaixo)
+tools/build-langs.js    gera en/ e es/
+vercel.json             redirecionamentos dos links antigos ?lang=
 404.html                página de "não encontrada"
 robots.txt, sitemap.xml SEO
 site.webmanifest        ícones para celular
@@ -24,6 +27,11 @@ assets/
 **Textos em português:** edite direto no `index.html`.
 **Textos em inglês e espanhol:** cada texto tem uma chave no HTML (ex.: `data-i18n="hero.lead"`).
 Procure a mesma chave em `assets/js/i18n.js` e altere as versões `en` e `es`.
+
+**Páginas /en/ e /es/:** `en/index.html` e `es/index.html` são geradas a partir do `index.html` + `i18n.js`.
+Não edite esses arquivos à mão. Depois de mudar qualquer texto, rode `node tools/build-langs.js`
+e faça commit das páginas geradas junto. Links antigos com `?lang=en`/`?lang=es` redirecionam
+para as novas páginas (`vercel.json`).
 
 **Número do WhatsApp:** está em `assets/js/main.js` (`WA_NUMBER`) e nos links `https://wa.me/...` do `index.html`.
 Use busca e substituição por `5584994401796` se o número mudar.
@@ -45,7 +53,7 @@ Qualquer hospedagem de site estático funciona. Basta enviar a pasta inteira, co
 
 Depois de publicar:
 1. Aponte o DNS do domínio (no Registro.br) para a hospedagem escolhida, conforme as instruções dela.
-2. Cadastre o site no **Google Search Console** e envie `https://pousadabrisadocardeiro.com.br/sitemap.xml`.
+2. Cadastre o site no **Google Search Console** e envie `https://www.pousadabrisadocardeiro.com.br/sitemap.xml`.
 3. Coloque o link do site no perfil do Instagram e no Perfil da Empresa no Google.
 4. Teste a prévia do link colando o endereço em uma conversa do WhatsApp (deve aparecer a imagem com a logo).
 

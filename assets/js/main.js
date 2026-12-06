@@ -55,20 +55,49 @@
     return key;
   }
 
-  function detectLang() {
-    var param = new URLSearchParams(window.location.search).get('lang');
-    if (SUPPORTED.indexOf(param) > -1) return param;
-    var saved = storage.get('bdc-lang');
-    if (SUPPORTED.indexOf(saved) > -1) return saved;
-    // Robôs de busca sempre leem a versão em português
-    if (/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|whatsapp/i.test(navigator.userAgent)) return 'pt';
-    var nav = ((navigator.languages && navigator.languages[0]) || navigator.language || 'pt').toLowerCase();
-    if (nav.indexOf('pt') === 0) return 'pt';
-    if (nav.indexOf('es') === 0) return 'es';
-    return 'en';
+  /* Cada idioma tem a sua página: / (pt), /en/ e /es/ (geradas por tools/build-langs.js) */
+  var LANG_PATH = { pt: '/', en: '/en/', es: '/es/' };
+  var isFile = window.location.protocol === 'file:';
+
+  function pageLang() {
+    var l = (document.documentElement.lang || 'pt').slice(0, 2).toLowerCase();
+    return SUPPORTED.indexOf(l) > -1 ? l : 'pt';
   }
 
-  function applyLang(next, opts) {
+  /* Na página em português, leva o visitante à versão do idioma dele
+     (link antigo ?lang=, escolha salva ou idioma do navegador).
+     Robôs de busca ficam na página que pediram. */
+  function redirectToPreferredLang() {
+    if (isFile || pageLang() !== 'pt') return false;
+    var param = new URLSearchParams(window.location.search).get('lang');
+    var target = SUPPORTED.indexOf(param) > -1 ? param : null;
+    if (!target) {
+      if (/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|whatsapp/i.test(navigator.userAgent)) return false;
+      var saved = storage.get('bdc-lang');
+      if (SUPPORTED.indexOf(saved) > -1) target = saved;
+      else {
+        var nav = ((navigator.languages && navigator.languages[0]) || navigator.language || 'pt').toLowerCase();
+        target = nav.indexOf('pt') === 0 ? 'pt' : nav.indexOf('es') === 0 ? 'es' : 'en';
+      }
+    }
+    if (target === 'pt') {
+      if (param) window.history.replaceState(null, '', '/' + window.location.hash);
+      return false;
+    }
+    window.location.replace(LANG_PATH[target] + window.location.hash);
+    return true;
+  }
+
+  function switchLang(next) {
+    storage.set('bdc-lang', next);
+    if (!isFile && next !== pageLang()) {
+      window.location.href = LANG_PATH[next] + window.location.hash;
+      return;
+    }
+    applyLang(next); // arquivo aberto direto do computador: traduz na própria página
+  }
+
+  function applyLang(next) {
     lang = SUPPORTED.indexOf(next) > -1 ? next : 'pt';
     document.documentElement.lang = HTML_LANG[lang];
 
@@ -84,15 +113,6 @@
     updateMenuLabel();
     updateWaLinks();
     clearErrors();
-
-    if (opts && opts.persist) {
-      storage.set('bdc-lang', lang);
-      try {
-        var url = new URL(window.location.href);
-        if (lang === 'pt') url.searchParams.delete('lang'); else url.searchParams.set('lang', lang);
-        window.history.replaceState(null, '', url.pathname + url.search + url.hash);
-      } catch (e) { /* file:// ou navegador antigo */ }
-    }
   }
 
   /* ------------------------------------------------------------------
@@ -314,7 +334,7 @@
     if (desktop.addEventListener) desktop.addEventListener('change', onDesktop); else if (desktop.addListener) desktop.addListener(onDesktop);
 
     $$('.lang-switch button').forEach(function (b) {
-      b.addEventListener('click', function () { applyLang(b.getAttribute('data-lang'), { persist: true }); });
+      b.addEventListener('click', function () { switchLang(b.getAttribute('data-lang')); });
     });
   }
 
@@ -459,8 +479,9 @@
      Início
      ------------------------------------------------------------------ */
   function init() {
+    if (redirectToPreferredLang()) return;
     captureBase();
-    applyLang(detectLang(), { persist: false });
+    applyLang(pageLang());
     initHeader();
     initActiveSection();
     initReveal();
